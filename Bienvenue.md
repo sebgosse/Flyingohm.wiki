@@ -1,1 +1,1 @@
-Welcome to the Flyingohm wiki!
+Bienvenue sur le Wiki du projet FlyingOhm.
