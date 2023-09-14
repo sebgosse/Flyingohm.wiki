@@ -1,3 +1,5 @@
+Voici la liste des composants nécessaires pour la réalisation du FlingOhm V2 (Cliquer sur le composant pour être redirigé vers le site) :
+
 Moteur : 
 * [MAD M50C35 34KV](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjvu6vI36qBAxWzQaQEHU0DCDUQFnoECBYQAQ&url=https%3A%2F%2Fwww.mad-motor.com%2Fproducts%2Fmad-components-m50c35-pro-eee.html&usg=AOvVaw3Yb3vYdFgSnqKSkYKnD7ft&opi=89978449)
 
